@@ -88,7 +88,7 @@ public:
     Vector2 GenerateRandomPos(std::deque<Vector2> snakeBody) {
         Vector2 position = GenerateRandomCell();
         while (ElementInDeque(position, snakeBody)) {
-
+            position = GenerateRandomCell();
         }
         return position;
     }
