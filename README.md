@@ -11,7 +11,7 @@ The retro Snake game built in C++ using the raylib library.
 
 ```cd Snake-Game```
 
-```cmake -S . -B build && cmake --build build && ./build/snake-game```
+```cmake -S . -B build && cmake --build build && ./build/snake_game```
 
 #### Controls:
 
