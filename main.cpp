@@ -122,6 +122,9 @@ public:
     void Draw() {
         food.Draw();
         snake.Draw();
+        if (!running) {
+            DrawText("GAME OVER",6*cellSize,4*cellSize,3 *cellSize,WHITE);
+        }
     }
 
     void Update() {
@@ -131,10 +134,6 @@ public:
             CheckCollisionWithEdge();
             CheckCollisionWithTail();
         }
-        else {
-            DrawText("GAME OVER",6*cellSize,4*cellSize,3 *cellSize,WHITE);
-        }
-
     }
 
     void CheckCollisionWithFood() {
