@@ -36,3 +36,5 @@ The retro Snake game built in C++ using the raylib library.
 
 
 ##### Note: First build downloads raylib library, might take a minute or two
+
+#### Built by following: https://youtu.be/LGqsnM_WEK4?si=aTut71UjBmbXYnr7
